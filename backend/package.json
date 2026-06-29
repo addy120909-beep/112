@@ -1,0 +1,23 @@
+{
+  "name": "@mission-control/backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "selftest:learning": "tsx src/learning/learningLoopSelfTest.ts",
+    "selftest:council": "tsx src/agents/councilSelfTest.ts",
+    "selftest:bridge": "tsx src/execution/councilExecutionBridgeSelfTest.ts",
+    "replay:bridge": "tsx src/execution/councilExecutionBridgeReplay.ts"
+  },
+  "dependencies": {
+    "@mission-control/core": "0.1.0",
+    "tsx": "^4.16.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10"
+  }
+}

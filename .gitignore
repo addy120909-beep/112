@@ -1,0 +1,28 @@
+.env
+.env.*
+!.env.example
+!.env.production.example
+.tools/
+node_modules/
+dist/
+*.pyc
+__pycache__/
+.pytest_cache/
+
+# Local data, logs, and generated artifacts
+data/
+logs/
+reports/
+runtime/
+策略交易日志/
+
+# Generated strategy variants and local backups
+strategy_genomes/mutated/
+*.db
+*.sqlite
+*.jsonl
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

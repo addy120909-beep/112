@@ -1,0 +1,48 @@
+{
+  "strategy_id": "base_stat_arb",
+  "family": "stat_arb",
+  "version": "4.0-ac",
+  "enabled": false,
+  "created_at": "2026-06-28T00:00:00+00:00",
+  "parent_id": null,
+  "entry_rules": {
+    "min_zscore": 1.0,
+    "max_zscore": 2.8,
+    "min_cointegration_score": 0.7,
+    "max_half_life": 48,
+    "max_beta_jump": 0.18
+  },
+  "exit_rules": {
+    "take_profit_zscore": 0.5,
+    "stop_loss_zscore": 3.6,
+    "max_holding_minutes": 7200
+  },
+  "filters": {
+    "min_edge_cost_multiple": 0.5,
+    "min_volume_ratio": 0.8,
+    "max_orderbook_cost": 0.003
+  },
+  "risk_limits": {
+    "shadow_only": true,
+    "candidate_requires_trade_engine": true
+  },
+  "regime_bias": {
+    "mean_reversion_favorable": 1.0,
+    "transition_zone": 0.35,
+    "noise_dominated": 0.1
+  },
+  "mutation_bounds": {
+    "entry_rules.min_zscore": [0.6, 2.2],
+    "entry_rules.max_zscore": [1.2, 3.6],
+    "entry_rules.min_cointegration_score": [0.55, 0.85],
+    "entry_rules.max_half_life": [12, 96],
+    "entry_rules.max_beta_jump": [0.08, 0.25],
+    "filters.min_edge_cost_multiple": [0.35, 1.2],
+    "filters.min_volume_ratio": [0.5, 1.5],
+    "filters.max_orderbook_cost": [0.001, 0.006],
+    "exit_rules.take_profit_zscore": [0.1, 1.2],
+    "exit_rules.stop_loss_zscore": [2.2, 5.0],
+    "exit_rules.max_holding_minutes": [120, 10080]
+  },
+  "promotion_status": "base"
+}
